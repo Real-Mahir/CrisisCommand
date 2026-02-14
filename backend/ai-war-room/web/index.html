@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Crisis War Room - Fire Decision Support</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="dot"></div>
+      <div>
+        <div class="title">AI Crisis War Room</div>
+        <div class="subtitle">Fire Accident Decision Support (Explainable - Real-time)</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="badge" id="backendStatus">Backend: Unknown</div>
+      <label class="toggle">
+        <input type="checkbox" id="pauseToggle" />
+        <span>Pause Live</span>
+      </label>
+      <label class="toggle">
+        <input type="checkbox" id="compactToggle" />
+        <span>Compact</span>
+      </label>
+      <button id="refreshBtn" class="btn">Refresh</button>
+    </div>
+  </header>
+
+  <main class="grid">
+    <section class="card span-12">
+      <div class="card-header">
+        <h2>INPUT</h2>
+        <p>Simulated sources: CCTV text, emergency calls, field officers</p>
+      </div>
+      <div class="card-body">
+        <div class="hint">
+          This UI reads from your existing APIs. If you already ingest via another tool, keep using it.
+        </div>
+        <div class="row">
+          <div class="pill">Explainable Agents: Rule-based</div>
+          <div class="pill">Latency Target: &lt; 2s</div>
+          <div class="pill">Pipeline: Events -> Incident -> Insights</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card span-4">
+      <div class="card-header">
+        <h2>EVENTS</h2>
+        <p>Raw incoming signals (Redis Streams)</p>
+      </div>
+      <div class="card-body">
+        <div id="eventsList" class="list"></div>
+      </div>
+    </section>
+
+    <section class="card span-4">
+      <div class="card-header">
+        <h2>AI INCIDENTS</h2>
+        <p>Agent #1 - Aggregation + Severity</p>
+      </div>
+      <div class="card-body">
+        <div id="incidentsView"></div>
+      </div>
+    </section>
+
+    <section class="card span-4">
+      <div class="card-header">
+        <h2>AI INSIGHTS</h2>
+        <p>Agent #2 - Recommendations (Explainable)</p>
+      </div>
+      <div class="card-body">
+        <div id="insightsView"></div>
+      </div>
+    </section>
+
+    <section class="card span-12 foot">
+      <div class="card-body footrow">
+        <div class="small">Demo Tip: Trigger 3-5 events quickly, watch incident severity update, then insights change.</div>
+        <div class="small" id="lastUpdated">Last updated: -</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

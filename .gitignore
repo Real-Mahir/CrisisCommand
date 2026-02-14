@@ -1,0 +1,31 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# logs
+*.log
+
+# env files
+.env
+.env.*
+!.env.example
+
+# node/next
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# build artifacts
+dist/
+build/
+coverage/
