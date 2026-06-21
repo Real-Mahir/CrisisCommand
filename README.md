@@ -42,7 +42,7 @@ CrisisCommand/
 If you are starting fresh:
 
 ```bash
-git clone https://github.com/pranayreddy-08/CrisisCommand.git
+git clone https://github.com/Real-Mahir/CrisisCommand.git
 cd CrisisCommand
 ```
 
